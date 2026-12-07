@@ -117,6 +117,13 @@ Get the latest version from **[Releases](https://github.com/ZveR1nMe/vLAN-Pane-r
 
 Installed copies update themselves from here.
 
+**Or with Homebrew** (Mac):
+
+```sh
+brew tap zver1nme/vlan-pane https://github.com/ZveR1nMe/vLAN-Pane-releases
+brew install --cask vlan-pane
+```
+
 **First launch on a Mac.** The app is not yet notarized by Apple, so macOS will say it can't check it. Open the dmg,
 drag vLAN Pane to Applications, try to open it once, then go to **System Settings ▸ Privacy & Security** and click
 **Open Anyway**. You only need to do this once.
