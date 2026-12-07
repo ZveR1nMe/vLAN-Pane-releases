@@ -121,6 +121,7 @@ Installed copies update themselves from here.
 
 ```sh
 brew tap zver1nme/vlan-pane https://github.com/ZveR1nMe/vLAN-Pane-releases
+brew trust zver1nme/vlan-pane
 brew install --cask vlan-pane
 ```
 
