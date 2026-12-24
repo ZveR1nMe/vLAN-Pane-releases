@@ -1,6 +1,6 @@
 cask "vlan-pane" do
-  version "0.7.5"
-  sha256 "2689e62c20bcd01a8793b8c3efd9173b80399f8fee473569594e8d5b3dd1cb5f"
+  version "0.7.6"
+  sha256 "bf89218cbf140aa8119ebac7e21bdf103eb31880351cf23e0f045a54f3b980c6"
 
   url "https://github.com/ZveR1nMe/vLAN-Pane-releases/releases/download/v#{version}/vLAN-Pane_#{version}_arm64.dmg"
   name "vLAN Pane"
